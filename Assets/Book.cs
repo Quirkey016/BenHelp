@@ -35,6 +35,8 @@ public class Book : MonoBehaviour
     private void Interact()
     {
         isInRange = Physics.OverlapSphere(origin.position, range, playerLayer).Length > 0;
+
+
         switch (isInRange)
         {
             case true:
@@ -43,14 +45,14 @@ public class Book : MonoBehaviour
                 if (Input.GetKeyDown(key))
                 {
                     pressToOpenScreen.gameObject.SetActive(false);
+                    diaryEntry.SetActive(true);
                 }
-            }
+
                 break;
+            }
             case false:
-            {
                 pressToOpenScreen.gameObject.SetActive(false);
                 diaryEntry.gameObject.SetActive(false);
-            }
                 break;
         }
     }
