@@ -56,5 +56,10 @@ public class Player : MonoBehaviour
 
         _direction = orientation.forward * verticalInput + orientation.right * horizontalInput;
         rb.AddForce(_direction.normalized * (speed * Time.deltaTime), ForceMode.Force);
+
+        if (horizontalInput == 0 && verticalInput == 0)
+        {
+            rb.linearVelocity = Vector3.zero;
+        }
     }
 }
