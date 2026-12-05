@@ -45,7 +45,7 @@ public class Door : MonoBehaviour
                 pressToOpenScreen.SetActive(true);
                 if (Input.GetKeyDown(KeyCode.E))
                 {
-                    SceneManager.LoadScene(Random.Range(4, 6));
+                    SceneManager.LoadScene(4);
 
                 }
 

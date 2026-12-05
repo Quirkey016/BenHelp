@@ -7,11 +7,12 @@ public class WaterDeath : MonoBehaviour
     public int scene;
     private void OnTriggerEnter(Collider other)
     {
-        
+        Debug.Log(other.gameObject.name);
 
-        if (other.gameObject.layer == player)
+        if (other.gameObject.name == "First Person Controller")
         {
             SceneManager.LoadScene(scene);
+            Debug.Log(SceneManager.GetActiveScene().name);
         }
     }
 }
